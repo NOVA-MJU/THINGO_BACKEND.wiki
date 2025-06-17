@@ -18,6 +18,11 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
+<p align="">
+  <img src="https://github.com/user-attachments/assets/466886ea-9c06-4ebc-8c1d-1ed9ca57038e"/>
+</p>
+
+
 ## 목차
 <!-- ✔️ Markdown 리스트 대신 순수 HTML + <br> -->
 <p align="left">
