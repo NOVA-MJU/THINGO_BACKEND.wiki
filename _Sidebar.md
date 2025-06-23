@@ -1,5 +1,6 @@
 <h1> MJS 사용설명서 </h1>
     <ul>
+        <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/MJS-Challenge"> 🍺 MJS-Challenge</a> </li>
         <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/test"> 🍺 프로젝트 구조</a> </li>
         <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/test"> 🦗 AWS 클라우드 시스템 아키텍처</a> </li>
         <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/test"> 🪖 데이터베이스</a> </li>
