@@ -27,7 +27,7 @@ MJS 프로젝트의 모든 개발‧운영 문서를 한곳에 모았습니다.
 
 ## 0. 개요(Overview)
 - [프로젝트 소개](overview/프로젝트_소개.md)
-- [시스템 구성도](overview/시스템_아키텍처.md)
+- [시스템 아키텍처](overview/시스템_아키텍처.md)
 - [용어 사전(Glossary)](overview/용어_사전.md)
 
 ## 1. 도메인 정의(Domain)
