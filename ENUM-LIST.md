@@ -10,6 +10,12 @@
     
 ## GENDER
 
+| 코드   |  한글 |
+| ------ | ----- |
+| MALE   | 남성 |
+| FEMALE | 여성 |
+| OTHERS | 기타 |    
+    
 
 
 ## 📜 College enum (영문 ↔ 한글)
