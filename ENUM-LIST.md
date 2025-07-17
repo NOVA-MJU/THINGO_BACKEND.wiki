@@ -1,4 +1,21 @@
 
+> Enum은 대문자로 입력해주셔야합니다. 
+
+
+## 📜 College enum (영문 ↔ 한글)
+
+| 코드                                | 한글       |
+| --------------------------------- | ----------- |
+| HUMANITIES                        | 인문대학     |
+| SOCIAL\_SCIENCES                  | 사회과학 대학      |
+| MEDIA\_HUMANLIFE                  |미디어휴먼라이프대학|
+| BUSINESS                          | 경영대학      |
+| AI\_SOFTWARE                      |인공지능-소프트웨어융합대학 |
+| FUTURE\_CONVERGENCE               | 미래융합대학|
+| HONOR                             | 아너칼리지      |
+| OTHER                             | 기타 |
+
+
 ## 📜 DepartmentName enum (영문 ↔ 한글)
 
 | 코드                                | 한글          |
@@ -39,4 +56,5 @@
 | HONOR                             | 아너칼리지       |
 | OTHER                             | 기타          |
 
-> Enum은 대문자로 입력해주셔야합니다. 
+
+
