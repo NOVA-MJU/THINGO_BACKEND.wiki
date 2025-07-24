@@ -17,6 +17,21 @@
 | OTHERS | 기타 |    
     
 
+# Image Path Enum List
+
+이 페이지는 각 이미지 경로를 관리하는 Enum 리스트입니다. 각 Enum 항목에 대한 설명도 포함되어 있습니다.
+
+| Enum                | Path                                      | 의미 |
+|---------------------|-------------------------------------------|------|
+| `COMMUNITY_POST`     | `static/images/boards/`                  | 커뮤니티 게시글과 관련된 이미지를 저장하는 경로입니다. 게시글의 이미지들이 이 폴더에 위치합니다. |
+| `PROFILE_IMAGE`      | `static/images/member/profiles/`         | 회원 프로필 이미지를 저장하는 경로입니다. 사용자별 프로필 사진이 이 폴더에 저장됩니다. |
+| `DEPARTMENT_LOGO`    | `static/images/departments/logos/`       | 학과의 로고 이미지를 저장하는 경로입니다. 각 학과의 대표 로고 이미지가 이 폴더에 위치합니다. |
+| `DEPARTMENT_SCHEDULE`| `static/images/departments/schedules/`   | 학과 일정 이미지를 저장하는 경로입니다. 각 학과의 스케줄에 관련된 이미지가 이 폴더에 저장됩니다. |
+| `DEPARTMENT_NOTICE`  | `static/image/departments/notice`        | 학과 공지사항에 관련된 이미지를 저장하는 경로입니다. 공지사항과 관련된 이미지 파일들이 이 폴더에 위치합니다. |
+
+이 Enum 리스트는 프로젝트 내 이미지 경로를 관리하기 위해 사용됩니다. 각 경로는 이미지 파일을 불러오는 데에 필요하며, 이미지 관리의 효율성을 높이는 데 중요한 역할을 합니다.
+
+
 
 ## 📜 College enum (영문 ↔ 한글)
 
