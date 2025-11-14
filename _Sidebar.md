@@ -9,5 +9,5 @@
         <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/test"> 🌚 API 성능</a> </li>
         <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/회원-테스트-명세서"> 📜 테스트 코드 명세서 </a> </li>
         <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/contribution"> 🌊 기여자 및 협업 단체</a> </li>
-
+        <li><a href="https://github.com/NOVA-MJU/MJS_BACKEND/wiki/encryption-and-monitoring"> 로그 암호화 및 모니터링</a> </li>
     </ul>
